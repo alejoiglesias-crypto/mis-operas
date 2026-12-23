@@ -1,0 +1,672 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vita Brevis//Cartelera cultural//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vita Brevis — Cartelera cultural
+X-WR-CALDESC:Selección cultural. Una cita por producción; las últimas fe
+ chas no son reservas.
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:simon-boccanegra-real-2026@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART:20261229T183000Z
+DTEND:20261229T211500Z
+SUMMARY:Simon Boccanegra · Madrid [Reservada]
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+LOCATION:Madrid · Teatro Real
+CATEGORIES:Ópera,Reservada
+DESCRIPTION:Ópera · Reservada\nGiuseppe Verdi · Libreto de Francesco Mar
+ ia Piave y Arrigo Boito\nTeatro Real · 29 diciembre 2026\nEn la Génova m
+ edieval\, Verdi entrelaza la lucha por el poder con el drama íntimo de un
+  padre. La revisión de 1881 concentra esa tensión entre la reconciliaci
+ ón familiar y la política. La nueva producción del Teatro Real reúne l
+ a dirección escénica de Pierre Audi y la escenografía de Anish Kapoor\,
+  con Nicola Luisotti al frente de la orquesta.\nMartes 29 diciembre 2026 
+ · 19:30 · Sala Principal\nDuración aproximada: 2 h 45 min · Pausa: 25 
+ min\nTeatro Real · Ficha oficial: https://www.teatroreal.es/es/espectacul
+ o/simon-boccanegra\nPrograma de mano · PDF: https://www.teatroreal.es/sit
+ es/default/files/2026-12/M_PROGRAMASIMONBOCCANEGRA.pdf\nCartelera: https:/
+ /vitabrevis.art/#proximas
+URL:https://www.teatroreal.es/es/espectaculo/simon-boccanegra
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:En una semana: Simon Boccanegra
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT24H
+DESCRIPTION:Mañana: Simon Boccanegra
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aoi-wolf-lambs-wno-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Última fecha · American Opera Initiative: WOLF | LAMBS · Washing
+ ton\, DC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC · WNO Studio
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nJL Marlor · Clare Fuyuko Bie
+ rman\nÓpera contemporánea · Washington National Opera\nDos óperas de c
+ ámara sobre la vida universitaria y las presiones del grupo\, interpretad
+ as por los Cafritz Young Artists.\n15 y 16 enero · 19:00 · WNO Studio\, 
+ Washington\, DC\nEntradas: $50\, según WNO\nInformación y entradas ofici
+ ales: https://washnatopera.org/aoi\nCartelera: https://vitabrevis.art/#pro
+ ximas
+URL:https://washnatopera.org/aoi
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270102T140000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Americ
+ an Opera Initiative: WOLF | LAMBS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fanciulla-met-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Última fecha · La fanciulla del West · Nueva York
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Nueva York · Metropolitan Opera
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nGiacomo Puccini\nNueva produc
+ ción del Met · Metropolitan Opera\nPuesta en escena de Richard Jones\, c
+ on Vida Miknevičiūtė\, SeokJong Baek y Christopher Maltman\; dirección
+  musical de Keri-Lynn Wilson. Nueva producción para el Met.\n31 diciembre
+  2026\; 5\, 8\, 13\, 16\, 19\, 23\, 27 y 30 enero 2027 · Metropolitan Ope
+ ra\, Lincoln Center\, Nueva York\nInformación y entradas oficiales: https
+ ://v16live.metopera.org/season/2026-27-season/la-fanciulla-del-west/\nCart
+ elera: https://vitabrevis.art/#proximas
+URL:https://v16live.metopera.org/season/2026-27-season/la-fanciulla-del-wes
+ t/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270116T140000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de La fan
+ ciulla del West
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:impostor-lafayette-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Última fecha · The Impostor Unmasked · Washington\, DC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC · St. Francis Hall
+CATEGORIES:Música,En consideración
+DESCRIPTION:Música · En consideración\nFecha de referencia: última func
+ ión incluida en la selección de Vita Brevis\, no necesariamente el cierr
+ e de toda la producción. No es una reserva.\nDowland\, Campion\, Purcell 
+ y Handel\nConcierto escénico · Opera Lafayette\nMascarada musical de la 
+ Inglaterra del siglo XVII concebida con Bill Barclay. No es una ópera com
+ pleta.\n26 y 27 febrero · 19:30 · St. Francis Hall\, Washington\, DC\nIn
+ formación y entradas oficiales: https://www.operalafayette.org/the-impost
+ or-unmasked\nCartelera: https://vitabrevis.art/#proximas
+URL:https://www.operalafayette.org/the-impostor-unmasked
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270213T140000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de The Im
+ postor Unmasked
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:macbeth-baltimore-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Última fecha · Macbeth · Baltimore\, MD
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Baltimore\, MD · Engineers Club
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nGiuseppe Verdi\nÓpera en con
+ cierto con piano · Opera Baltimore\nDaniel Rich y Manuela Korossy protago
+ nizan el drama shakespeariano\, en versión de concierto con piano\, no co
+ n orquesta.\n3 y 5 marzo · 19:30\; 7 marzo · 15:00 · Engineers Club\, B
+ altimore\, MD\nInformación y entradas oficiales: https://www.operabaltimo
+ re.org/macbeth\nCartelera: https://vitabrevis.art/#proximas
+URL:https://www.operabaltimore.org/macbeth
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270221T140000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Macbet
+ h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:don-quichotte-wco-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Última fecha · Don Quichotte · Washington\, DC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC · Lisner Auditorium
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nJules Massenet\nÓpera en con
+ cierto · Washington Concert Opera\nObra de 1910 de rara programación\, c
+ on Christian Van Horn\, Elizabeth DeShong y Le Bu.\n14 marzo · 18:00 · L
+ isner Auditorium\, Washington\, DC\nDesde $51\nInformación y entradas ofi
+ ciales: https://concertopera.org/events/donquichotte\nCartelera: https://v
+ itabrevis.art/#proximas
+URL:https://concertopera.org/events/donquichotte
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270228T140000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Don Qu
+ ichotte
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:okeeffe-wno-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Última fecha · O’Keeffe: Kiss the Sky · Washington\, DC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC · Harman Hall
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nChristopher Tin · Kelley Rou
+ rke\nEstreno mundial · Washington National Opera\nUna ópera-ballet sobre
+  Georgia O’Keeffe\, con Isabel Leonard\, Christine Goerke y William Burd
+ en\; puesta en escena de Francesca Zambello y coreografía de Jessica Lang
+ .\n12\, 18 y 26 marzo · 19:00\; 14 y 21 marzo · 14:00 · Harman Hall\, W
+ ashington\, DC\nEl 14 de marzo coincide con Don Quichotte\nInformación y 
+ entradas oficiales: https://washnatopera.org/tickets\nCartelera: https://v
+ itabrevis.art/#proximas
+URL:https://washnatopera.org/tickets
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270312T140000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de O’Ke
+ effe: Kiss the Sky
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idomeneo-wno-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Última fecha · Idomeneo: A Trojan Tale · Washington\, DC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC · Harman Hall
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nWolfgang Amadeus Mozart\nÓpe
+ ra · Washington National Opera\nAdaptación de la ópera de Mozart con Gr
+ egory Kunde\; planteamiento de Francesca Zambello y Kelley Rourke.\n20 y 2
+ 5 marzo · 19:00\; 27 marzo · 14:00 · Harman Hall\, Washington\, DC\nInf
+ ormación y entradas oficiales: https://washnatopera.org/tickets\nCarteler
+ a: https://vitabrevis.art/#proximas
+URL:https://washnatopera.org/tickets
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270313T140000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Idomen
+ eo: A Trojan Tale
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rosenkavalier-met-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Última fecha · Der Rosenkavalier · Nueva York
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Nueva York · Metropolitan Opera
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nRichard Strauss\nÓpera · re
+ posición · Metropolitan Opera\nYannick Nézet-Séguin dirige la producci
+ ón de Robert Carsen\, con Rachel Willis-Sørensen\, Emily D’Angelo\, Yi
+ ng Fang y Günther Groissböck. Posibilidad de comparar con la función de
+  Viena de 2024.\n24\, 27 y 31 marzo\; 4\, 7 y 10 abril 2027 · Metropolita
+ n Opera\, Lincoln Center\, Nueva York\nInformación y entradas oficiales: 
+ https://v16live.metopera.org/season/2026-27-season/der-rosenkavalier/\nCar
+ telera: https://vitabrevis.art/#proximas
+URL:https://v16live.metopera.org/season/2026-27-season/der-rosenkavalier/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270327T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Der Ro
+ senkavalier
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dido-baltimore-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Última fecha · Dido and Aeneas · Baltimore\, MD
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Baltimore\, MD · Engineers Club
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nHenry Purcell\nÓpera en conc
+ ierto con piano · Opera Baltimore\nLa tragedia de Dido y Eneas según Pur
+ cell\, con acompañamiento de piano\; aproximadamente una hora de duració
+ n.\n14 y 16 abril · 19:30\; 18 abril · 15:00 · Engineers Club\, Baltimo
+ re\, MD\nInformación y entradas oficiales: https://www.operabaltimore.org
+ /dido-and-aeneas\nCartelera: https://vitabrevis.art/#proximas
+URL:https://www.operabaltimore.org/dido-and-aeneas
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270404T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Dido a
+ nd Aeneas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aida-philadelphia-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Última fecha · Aida · Filadelfia\, PA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Filadelfia\, PA · Academy of Music
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nGiuseppe Verdi\nNueva producc
+ ión · Opera Philadelphia\nKaneza Schaal dirige la nueva coproducción co
+ n diseños de Christopher Myers\; Corrado Rovaris al frente de la orquesta
+ \, Tiffany Townsend como Aida y Jonathan Burton como Radamès.\n17\, 20\, 
+ 23 y 25 abril 2027 · Academy of Music\, Filadelfia\, PA\nInformación y e
+ ntradas oficiales: https://www.operaphila.org/whats-on/2627-season/aida/\n
+ Cartelera: https://vitabrevis.art/#proximas
+URL:https://www.operaphila.org/whats-on/2627-season/aida/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270411T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Aida
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:traviata-wno-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Última fecha · La traviata · North Bethesda\, MD
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:North Bethesda\, MD · Strathmore
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nGiuseppe Verdi\nÓpera · Was
+ hington National Opera\nProducción de Francesca Zambello con Francesca Pi
+ a Vitale y Ben Bliss. El 30 de abril actúan los Cafritz Young Artists.\n2
+ 9 y 30 abril\, 1 mayo · The Music Center at Strathmore\, North Bethesda\,
+  MD\nDesde $45 más cargos · verificar horario del 1 de mayo\nInformació
+ n y entradas oficiales: https://washnatopera.org/la-traviata\nCartelera: h
+ ttps://vitabrevis.art/#proximas
+URL:https://washnatopera.org/la-traviata
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270417T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de La tra
+ viata
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pirata-wco-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Última fecha · Il pirata · Washington\, DC
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC · Lisner Auditorium
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nVincenzo Bellini\nÓpera en c
+ oncierto · Washington Concert Opera\nBel canto temprano con Angela Meade\
+ , Lawrence Brownlee y Will Liverman.\n2 mayo · 18:00 · Lisner Auditorium
+ \, Washington\, DC\nDesde $51\nInformación y entradas oficiales: https://
+ concertopera.org/events/ilpirata\nCartelera: https://vitabrevis.art/#proxi
+ mas
+URL:https://concertopera.org/events/ilpirata
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270418T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Il pir
+ ata
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clemenza-lafayette-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Última fecha · Metastasio’s La clemenza di Tito · Washington\,
+  DC / Nueva York
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Washington\, DC / Nueva York · Sixth & I / Merkin Hall
+CATEGORIES:Música,En consideración
+DESCRIPTION:Música · En consideración\nFecha de referencia: última func
+ ión incluida en la selección de Vita Brevis\, no necesariamente el cierr
+ e de toda la producción. No es una reserva.\nMozart\, Mysliveček\, Gluck
+  y Hasse\nConcierto vocal · Opera Lafayette\nNicholas Phan explora el per
+ sonaje de Tito a través de distintos compositores. Programa vocal compara
+ do\, no la ópera íntegra de Mozart.\n1 mayo · 19:30 · Sixth & I\, Wash
+ ington\, DC\; 4 mayo · 19:00 · Merkin Hall\, Nueva York\nCoincide con La
+  traviata el 1 de mayo\nInformación y entradas oficiales: https://www.ope
+ ralafayette.org/la-clamenza-di-tito\nCartelera: https://vitabrevis.art/#pr
+ oximas
+URL:https://www.operalafayette.org/la-clamenza-di-tito
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270420T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Metast
+ asio’s La clemenza di Tito
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sitcom-philadelphia-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Última fecha · Sitcom · Filadelfia\, PA
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Filadelfia\, PA · Suzanne Roberts Theatre
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nLuke Styles · Alan McKendric
+ k\nEstreno mundial · Opera Philadelphia\nÓpera cómica de cámara de len
+ guaje neobarroco que explora las convenciones narrativas de las comedias t
+ elevisivas.\n19 mayo · 19:00\; 21 y 22 mayo · 20:00\; 23 mayo · 14:00 
+ · Suzanne Roberts Theatre\, Filadelfia\, PA\nInformación y entradas ofic
+ iales: https://www.operaphila.org/whats-on/2627-season/sitcom/\nCartelera:
+  https://vitabrevis.art/#proximas
+URL:https://www.operaphila.org/whats-on/2627-season/sitcom/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270509T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Sitcom
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parsifal-met-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Última fecha · Parsifal · Nueva York
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Nueva York · Metropolitan Opera
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nRichard Wagner\nÓpera · rep
+ osición · Metropolitan Opera\nProducción de François Girard\, dirigida
+  por Yannick Nézet-Séguin\, con Piotr Beczała\, Elīna Garanča\, Peter
+  Mattei\, Ryan Speedo Green y Jongmin Park. Otra ocasión de comparar con 
+ Viena 2024.\n20\, 26 y 29 mayo\; 1 y 5 junio 2027 · Metropolitan Opera\, 
+ Lincoln Center\, Nueva York\nInformación y entradas oficiales: https://v1
+ 6live.metopera.org/season/2026-27-season/parsifal/\nCartelera: https://vit
+ abrevis.art/#proximas
+URL:https://v16live.metopera.org/season/2026-27-season/parsifal/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270522T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Parsif
+ al
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:butterfly-roh-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Última fecha · Madama Butterfly · Londres ★
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Londres · Royal Opera House
+CATEGORIES:Ópera,Prioritaria
+DESCRIPTION:Ópera · Prioritaria\nFecha de referencia: última función in
+ cluida en la selección de Vita Brevis\, no necesariamente el cierre de to
+ da la producción. No es una reserva.\nGiacomo Puccini\nPrioridad condicio
+ nada al reparto · Royal Opera House\nHenrik Nánási dirige. Asmik Grigor
+ ian figura entre las tres sopranos anunciadas: comprobar qué fechas canta
+  antes de reservar.\n19\, 20\, 22\, 23 y 24 julio · Covent Garden\, Londr
+ es\nVenta general: 10 febrero · 09:00 (Londres)\nInformación y entradas 
+ oficiales: https://www.rbo.org.uk/production/madama-butterfly-moshe-leiser
+ -patrice-caurier?cast=lucas-meachem\nCartelera: https://vitabrevis.art/#pr
+ oximas
+URL:https://www.rbo.org.uk/production/madama-butterfly-moshe-leiser-patrice
+ -caurier?cast=lucas-meachem
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270710T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Madama
+  Butterfly
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elektra-roh-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Última fecha · Elektra · Londres ★
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Londres · Royal Opera House
+CATEGORIES:Ópera,Prioritaria
+DESCRIPTION:Ópera · Prioritaria\nFecha de referencia: última función in
+ cluida en la selección de Vita Brevis\, no necesariamente el cierre de to
+ da la producción. No es una reserva.\nRichard Strauss\nPrioridad esencial
+  · Royal Opera House\nSemyon Bychkov dirige la reposición de Christof Lo
+ y\, con Aušrinė Stundytė como Elektra.\n21 y 24 julio · 19:30 · Coven
+ t Garden\, Londres\nVenta general: 10 febrero · 09:00 (Londres)\nInformac
+ ión y entradas oficiales: https://www.rbo.org.uk/production/elektra-chris
+ tof-loy\nCartelera: https://vitabrevis.art/#proximas
+URL:https://www.rbo.org.uk/production/elektra-christof-loy
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270710T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Elektr
+ a
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270209T090000Z
+DESCRIPTION:Mañana abre la venta: Londres · Royal Opera House · Elektra\
+ , Madama Butterfly
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jenufa-glyndebourne-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Última fecha · Jenůfa · East Sussex ★
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:East Sussex · Glyndebourne
+CATEGORIES:Ópera,Prioritaria
+DESCRIPTION:Ópera · Prioritaria\nFecha de referencia: última función in
+ cluida en la selección de Vita Brevis\, no necesariamente el cierre de to
+ da la producción. No es una reserva.\nLeoš Janáček\nPrioridad esencial
+  · Glyndebourne\nNueva producción de Yaël Farber\, con Yaritza Véliz y
+  Robin Ticciati.\n18\, 21\, 24 y 30 julio · Glyndebourne\, East Sussex\nV
+ enta general: 28 febrero\nInformación y entradas oficiales: https://www.g
+ lyndebourne.com/events/jenufa/\nCartelera: https://vitabrevis.art/#proxima
+ s
+URL:https://www.glyndebourne.com/events/jenufa/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270716T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Jenůf
+ a
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270227T140000Z
+DESCRIPTION:Mañana abre la venta: East Sussex · Glyndebourne · Jenůfa\,
+  La Cenerentola
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cenerentola-glyndebourne-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Última fecha · La Cenerentola · East Sussex ★
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:East Sussex · Glyndebourne
+CATEGORIES:Ópera,Prioritaria
+DESCRIPTION:Ópera · Prioritaria\nFecha de referencia: última función in
+ cluida en la selección de Vita Brevis\, no necesariamente el cierre de to
+ da la producción. No es una reserva.\nGioachino Rossini\nInterés alto ·
+  Glyndebourne\nNueva puesta en escena de Max Webster con Svetlina Stoyanov
+ a y Levy Sekgapane\; dirección musical de Enrique Mazzola\, salvo una fun
+ ción.\n20\, 23\, 28 y 31 julio · Glyndebourne\, East Sussex\n£30–305 
+ · Venta general: 28 febrero\nInformación y entradas oficiales: https://w
+ ww.glyndebourne.com/events/la-cenerentola/\nCartelera: https://vitabrevis.
+ art/#proximas
+URL:https://www.glyndebourne.com/events/la-cenerentola/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270717T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de La Cen
+ erentola
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:figaro-ohp-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Última fecha · Le nozze di Figaro · Londres
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Londres · Opera Holland Park
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nWolfgang Amadeus Mozart\nComp
+ lementaria · Opera Holland Park\nAlternativa mozartiana al aire libre\, s
+ egún disponibilidad del itinerario.\n24\, 27\, 29 y 31 julio · 19:15 · 
+ Holland Park\, Londres\n£35–240 · comprobar apertura de venta general\
+ nInformación y entradas oficiales: https://operahollandpark.com/productio
+ ns/le-nozze-di-figaro-4/\nCartelera: https://vitabrevis.art/#proximas
+URL:https://operahollandpark.com/productions/le-nozze-di-figaro-4/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270717T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de Le noz
+ ze di Figaro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondine-ohp-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Última fecha · La rondine · Londres ★
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Londres · Opera Holland Park
+CATEGORIES:Ópera,Prioritaria
+DESCRIPTION:Ópera · Prioritaria\nFecha de referencia: última función in
+ cluida en la selección de Vita Brevis\, no necesariamente el cierre de to
+ da la producción. No es una reserva.\nGiacomo Puccini\nInterés alto · O
+ pera Holland Park\nUna oportunidad de conocer una de las óperas menos hab
+ ituales de Puccini en un teatro de verano londinense.\n28 y 30 julio · 19
+ :30\; 1 agosto · 14:00 · Holland Park\, Londres\n£35–240 · comprobar
+  apertura de venta general\nInformación y entradas oficiales: https://ope
+ rahollandpark.com/productions/la-rondine-3/\nCartelera: https://vitabrevis
+ .art/#proximas
+URL:https://operahollandpark.com/productions/la-rondine-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270718T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de La ron
+ dine
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:traviata-glyndebourne-2027@vitabrevis.art
+DTSTAMP:20261223T020000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Última fecha · La traviata · East Sussex
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:East Sussex · Glyndebourne
+CATEGORIES:Ópera,En consideración
+DESCRIPTION:Ópera · En consideración\nFecha de referencia: última funci
+ ón incluida en la selección de Vita Brevis\, no necesariamente el cierre
+  de toda la producción. No es una reserva.\nGiuseppe Verdi\nComplementari
+ a · Glyndebourne\nReposición de Tom Cairns\; Louise Alder como Violetta 
+ en julio y Elisa Verzier desde el 1 de agosto.\n22\, 25 y 29 julio\; 1 ago
+ sto · Glyndebourne\, East Sussex\n£30–305 · Venta general: 28 febrero
+ \nInformación y entradas oficiales: https://www.glyndebourne.com/events/l
+ a-traviata/\nCartelera: https://vitabrevis.art/#proximas
+URL:https://www.glyndebourne.com/events/la-traviata/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20270718T130000Z
+DESCRIPTION:Quedan dos semanas para la última fecha seleccionada de La tra
+ viata
+END:VALARM
+END:VEVENT
+END:VCALENDAR
